@@ -1,0 +1,6 @@
+{
+  "name": "Tone Transformer",
+  "description": "이메일 작성 부담을 줄여주는 SOLID 설계 기반의 이메일 톤 변환기 (Email Tone Transformer)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
